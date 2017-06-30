@@ -49,7 +49,7 @@
 
 - **Eclipse Integrated Development Environment (IDE)**
     *
-Eclipse IDE is required to install Eclipse TITAN environment. We recommend users to check and download the latest Eclipse IDE release from [here](https://www.eclipse.org/downloads/packages/release). Note that Eclipse IDE MARS has been successfully evaluated with Eclipse TITAN.
+Eclipse IDE is required to install Eclipse TITAN environment. We recommend users to check and download the latest Eclipse IDE release from [here](https://www.eclipse.org/downloads/packages). Note that Eclipse IDE MARS has been successfully evaluated with Eclipse TITAN.
 
 - **Eclipse TITAN**
   * **Eclipse TITAN Core**
