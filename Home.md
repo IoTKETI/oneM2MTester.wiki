@@ -111,7 +111,20 @@ _** **NOTE**: If you encounter `"out of memory allocating error"` when you compi
 
 - **Run Testcases Against IUT**
   * In TITAN Executor graphical user interface, testcases can be started by TITAN Execution Controller. The TITAN Executor controls the test execution and generates final verdict for each executed testcase while TITAN LogViewer generates logs during the testcase execution.
+  * If users prefer using Command Line (CLI) to execute testcase, go following steps:
+     * Step-1:  Add testcase list into the `[EXECUTE]` section in a Titan configuration (.cfg) file, e.g.
 
+    `[EXECUTE]`
+
+        # In this section you can specify what parts of your test suite you want to execute.
+
+        OneM2M_Testcases.TC_CSE_GEN_DEL_001_CSR;
+
+        OneM2M_Testcases.TC_CSE_GEN_UPD_001_CSR;
+     * Step-2: Run following command in CLI to execute testcases
+
+        `ttcn3_start ./[EXECUTABLE_TEST_SUITE_NAME] <TITAN_CONFIGURATION_FILENAME>.cfg`
+   
 
 - **Check Verdict**
   * The testers and test experts can check the verdict and evaluate the verdict is trusted or not. In the case of "fail" or "inconc" verdict, the testers can refer to the running logs to debug the IUT to find what caused that exception.
