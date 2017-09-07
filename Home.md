@@ -85,6 +85,14 @@ Build project via Command Line Mode (CLI) following
       `~/oneM2MTester_v_2_0_0$ ttcn3_makefilegen -t oneM2MTester_v_2_0_0.tpd`, then a new `/bin` directory will be generated containing all linked files associated with a makefile
   * Go to `/bin` directory, and build the oneM2MTester project using command 
    `make` or you can choose how many CPU cores to compile the project in order to speed up the compiling by using command `make -j8` in case your machine has at least an 8-core CPU.
+  
+_** **NOTE**: If you encounter `"out of memory allocating error"` when you compile the oneM2MTester project, try to update the gcc compiler flag `CXXFLAGS` in the Makefile (under the `/bin` directory) as follows.**_
+   
+   `CXXFLAGS = -Wall -O2` or,
+
+   `CXXFLAGS = -Wall --param ggc-min-expand=10 -O2`, or
+
+   `CXXFLAGS = -Wall --param ggc-min-expand=10 -O1`
 
 - **Set IUT Configurations and TITAN Runtime Configurations**
 
