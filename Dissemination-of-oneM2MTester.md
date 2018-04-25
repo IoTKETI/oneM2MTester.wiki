@@ -5,7 +5,7 @@
       * oneM2MTester team: 7 conformance test sessions
          * Ran and evaluated 258 oneM2M release 1 testcases
          * Tested implementations of HTTP protocol and JSON serialization
-    * Event captures
+    * Event capture
           ![5th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/5th_oneM2M_IoP/5th_oneM2M_IoP_event_00.jpg)
 
 
@@ -14,7 +14,7 @@
          * Ran and evaluated around 200 oneM2M release-2 based testcases (Abstract Test Suite)
          * Tested implementations of HTTP, CoAP protocol with XML and JSON serializations
          * Evaluated oneM2MTester v2.0, an implementation of oneM2M port enhanced with translation capabilities
-    * Event captures
+    * Event capture
           ![4th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/4th_oneM2M_IoP/4th_oneM2M_IoP_event_00.png)
 
   * [3rd oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1117-onem2m-interop-3)
