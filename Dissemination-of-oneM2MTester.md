@@ -1,7 +1,16 @@
 ## **Welcome to oneM2MTester Dissemination Page!** 
 
 - **ETSI PlugTest Event**
-   * [4th oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1178-onem2m-interop-4%20)
+   * [5th oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1211-onem2m-interop-5)
+      * oneM2MTester team: 5 conformance test sessions
+         * Ran and evaluated around 200 oneM2M release-2 based testcases (Abstract Test Suite)
+         * Tested implementations of HTTP, CoAP protocol with XML and JSON serializations
+         * Evaluated oneM2MTester v2.0, an implementation of oneM2M port enhanced with translation capabilities
+    * Event captures
+          ![4th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/4th_oneM2M_IoP/5th_oneM2M_IoP_event_00.png)
+
+
+   * [4th oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1178-onem2m-interop-4)
       * oneM2MTester team: 5 conformance test sessions
          * Ran and evaluated around 200 oneM2M release-2 based testcases (Abstract Test Suite)
          * Tested implementations of HTTP, CoAP protocol with XML and JSON serializations
