@@ -3,7 +3,7 @@
 - **ETSI PlugTest Event**
    * [5th oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1211-onem2m-interop-5)
       * oneM2MTester team: 7 conformance test sessions
-         * Ran and evaluated around 258 oneM2M release 1 testcases (Abstract Test Suite)
+         * Ran and evaluated 258 oneM2M release 1 testcases
          * Tested implementations of HTTP protocol and JSON serialization
     * Event captures
           ![5th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/5th_oneM2M_IoP/5th_oneM2M_IoP_event_00.jpg)
