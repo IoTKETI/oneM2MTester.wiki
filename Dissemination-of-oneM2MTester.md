@@ -7,7 +7,7 @@
          * Tested implementations of HTTP, CoAP protocol with XML and JSON serializations
          * Evaluated oneM2MTester v2.0, an implementation of oneM2M port enhanced with translation capabilities
     * Event captures
-          ![5th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/5th_oneM2M_IoP/5th_oneM2M_IoP_event_00.png)
+          ![5th IoP](https://github.com/IoTKETI/oneM2MTester/blob/master/Dissemination/ETSI_PlugTest_Event/5th_oneM2M_IoP/5th_oneM2M_IoP_event_00.jpg)
 
 
    * [4th oneM2M Interoperability Event](http://www.etsi.org/news-events/events/1178-onem2m-interop-4)
